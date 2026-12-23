@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "repo": "WINE92/lostark_font-releases",
+  "updatedAt": "2026-12-23T20:34:03+08:00",
+  "latest": {
+    "version": "v0.1.1",
+    "tag": "v0.1.1",
+    "publishedAt": "2026-12-22T20:01:17Z",
+    "buildTime": "2026-12-23 03:40:27",
+    "autoSummary": "更新 3,032 条译文",
+    "note": "全量补翻 3,032 条核心战斗与新版本未汉化文本",
+    "notes": [
+      "全量补翻 3,032 条核心战斗与新版本未汉化文本，涵盖全职业 PVE 技能三脚架（2,329 条）、方舟被动进化/觉悟/跃进（383 条）与 T4 饰品打磨效果（21 条）",
+      "同步补全方舟星盘（Ark Grid）、战斗效果、职业特性能量条、技能基础说明及属性词条转换共 299 条",
+      "严格对齐国服/汉化库术语，全部通过排版标签自动化校验及双版本回环解密验包"
+    ],
+    "stats": {
+      "totalRows": 700647,
+      "translatedRows": 700647,
+      "untranslatedRows": 0,
+      "columns": 12,
+      "integrityStatus": "PASS"
+    },
+    "variants": {
+      "lite": {
+        "available": true,
+        "releaseAsset": "font-lite.lpk",
+        "sizeBytes": 140077304,
+        "sizeLabel": "133.59 MB",
+        "entryCount": 7,
+        "sha256": "a28c935857a4fd490f125335ee1442dd640891ceb95c4540eea82c123dff4474",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.1/font-lite.lpk",
+        "releaseTag": "v0.1.1"
+      },
+      "full": {
+        "available": true,
+        "releaseAsset": "font-full.lpk",
+        "sizeBytes": 171202792,
+        "sizeLabel": "163.27 MB",
+        "entryCount": 31,
+        "sha256": "d4c9ec153aef0a18f4eea3b87f409588a176f6065cd9ead3b30231a295dd3b29",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.1/font-full.lpk",
+        "releaseTag": "v0.1.1"
+      }
+    }
+  },
+  "history": [
+    {
+      "version": "v0.1.1",
+      "tag": "v0.1.1",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T20:01:17Z",
+      "buildTime": "2026-12-23 03:40:27",
+      "autoSummary": "更新 3,032 条译文",
+      "note": "全量补翻 3,032 条核心战斗与新版本未汉化文本",
+      "notes": [
+        "全量补翻 3,032 条核心战斗与新版本未汉化文本，涵盖全职业 PVE 技能三脚架（2,329 条）、方舟被动进化/觉悟/跃进（383 条）与 T4 饰品打磨效果（21 条）",
+        "同步补全方舟星盘（Ark Grid）、战斗效果、职业特性能量条、技能基础说明及属性词条转换共 299 条",
+        "严格对齐国服/汉化库术语，全部通过排版标签自动化校验及双版本回环解密验包"
+      ],
+      "variants": {
+        "lite": {
+          "available": true,
+          "sizeLabel": "133.59 MB",
+          "sha256": "a28c935857a4fd490f125335ee1442dd640891ceb95c4540eea82c123dff4474"
+        },
+        "full": {
+          "available": true,
+          "sizeLabel": "163.27 MB",
+          "sha256": "d4c9ec153aef0a18f4eea3b87f409588a176f6065cd9ead3b30231a295dd3b29"
+        }
+      }
+    },
+    {
+      "version": "v0.1.0",
+      "tag": "v0.1.0",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T16:07:36Z",
+      "buildTime": "2026-12-22 23:55:00",
+      "autoSummary": "同步官方最新 12 列结构",
+      "note": "工程化重构并推出轻量版与完整底包版双方案",
+      "notes": [
+        "同步 Steam 官方最新 12 列数据库结构，完整适配 700,647 条中文译文",
+        "推出轻量规范版与完整官方底包版双方案，改用 5 字重原版 MiSans v4.009",
+        "加入回环解密、SQLite 完整性校验与 SHA-256 验包流程"
+      ],
+      "variants": {
+        "lite": {
+          "available": true,
+          "sizeLabel": "133.61 MB",
+          "sha256": "174e5c01e477a035c7781abf32903fea2954735a340b3a6774cb61bfc6bb1834"
+        },
+        "full": {
+          "available": true,
+          "sizeLabel": "163.29 MB",
+          "sha256": "31af70d8c86c5875e7ce3e820a0a44c86d1d18559d849487b9048dd385b0df02"
+        }
+      }
+    }
+  ]
+}
