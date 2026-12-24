@@ -1,18 +1,16 @@
 {
   "schemaVersion": 1,
   "repo": "WINE92/lostark_font-releases",
-  "updatedAt": "2026-12-23T21:04:15+08:00",
+  "updatedAt": "2026-12-24T19:43:49+08:00",
   "latest": {
-    "version": "v0.1.1",
-    "tag": "v0.1.1",
-    "publishedAt": "2026-12-22T20:01:17Z",
-    "buildTime": "2026-12-23 03:40:27",
-    "autoSummary": "更新 3,032 条译文",
-    "note": "全量补翻 3,032 条核心战斗与新版本未汉化文本",
+    "version": "v0.1.2",
+    "tag": "v0.1.2",
+    "publishedAt": "2026-12-24T19:43:49+08:00",
+    "buildTime": "2026-12-24 19:41:42",
+    "autoSummary": "译文更新（修订 164 条）",
+    "note": "修复需要通过聊天回复的任务暗雷；补翻匹配、招募与多重暴击统计、译文更新（修订 164 条）",
     "notes": [
-      "全量补翻 3,032 条核心战斗与新版本未汉化文本，涵盖全职业 PVE 技能三脚架（2,329 条）、方舟被动进化/觉悟/跃进（383 条）与 T4 饰品打磨效果（21 条）",
-      "同步补全方舟星盘（Ark Grid）、战斗效果、职业特性能量条、技能基础说明及属性词条转换共 299 条",
-      "严格对齐国服/汉化库术语，全部通过排版标签自动化校验及双版本回环解密验包"
+      "修复需要通过聊天回复的任务暗雷；补翻匹配、招募与多重暴击统计、译文更新（修订 164 条）"
     ],
     "stats": {
       "totalRows": 700647,
@@ -25,26 +23,50 @@
       "lite": {
         "available": true,
         "releaseAsset": "font-lite.lpk",
-        "sizeBytes": 140077304,
+        "sizeBytes": 140081400,
         "sizeLabel": "133.59 MB",
         "entryCount": 7,
-        "sha256": "a28c935857a4fd490f125335ee1442dd640891ceb95c4540eea82c123dff4474",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.1/font-lite.lpk",
-        "releaseTag": "v0.1.1"
+        "sha256": "c4905d3e1e55cf990ce2704855686c30ec4e1bf10dd1c00752548e3da17d455f",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.2/font-lite.lpk",
+        "releaseTag": "v0.1.2"
       },
       "full": {
         "available": true,
         "releaseAsset": "font-full.lpk",
-        "sizeBytes": 171202792,
-        "sizeLabel": "163.27 MB",
+        "sizeBytes": 171206888,
+        "sizeLabel": "163.28 MB",
         "entryCount": 31,
-        "sha256": "d4c9ec153aef0a18f4eea3b87f409588a176f6065cd9ead3b30231a295dd3b29",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.1/font-full.lpk",
-        "releaseTag": "v0.1.1"
+        "sha256": "bc5aa81e03de3be8a96e295fe9c1ec42464f7f52e5889b76a2d0576d7a099104",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.2/font-full.lpk",
+        "releaseTag": "v0.1.2"
       }
     }
   },
   "history": [
+    {
+      "version": "v0.1.2",
+      "tag": "v0.1.2",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T19:43:49+08:00",
+      "buildTime": "2026-12-24 19:41:42",
+      "autoSummary": "译文更新（修订 164 条）",
+      "note": "修复需要通过聊天回复的任务暗雷；补翻匹配、招募与多重暴击统计、译文更新（修订 164 条）",
+      "notes": [
+        "修复需要通过聊天回复的任务暗雷；补翻匹配、招募与多重暴击统计、译文更新（修订 164 条）"
+      ],
+      "variants": {
+        "lite": {
+          "available": true,
+          "sizeLabel": "133.59 MB",
+          "sha256": "c4905d3e1e55cf990ce2704855686c30ec4e1bf10dd1c00752548e3da17d455f"
+        },
+        "full": {
+          "available": true,
+          "sizeLabel": "163.28 MB",
+          "sha256": "bc5aa81e03de3be8a96e295fe9c1ec42464f7f52e5889b76a2d0576d7a099104"
+        }
+      }
+    },
     {
       "version": "v0.1.1",
       "tag": "v0.1.1",
