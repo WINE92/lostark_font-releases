@@ -1,18 +1,16 @@
 {
   "schemaVersion": 1,
   "repo": "WINE92/lostark_font-releases",
-  "updatedAt": "2026-12-24T23:46:34+08:00",
+  "updatedAt": "2026-12-26T01:28:23+08:00",
   "latest": {
-    "version": "v0.1.3",
-    "tag": "v0.1.3",
-    "publishedAt": "2026-12-24T23:46:34+08:00",
-    "buildTime": "2026-12-24 23:44:23",
-    "autoSummary": "译文更新（修订 19 条）",
-    "note": "优化成长任务阶段徽章显示（恢复 1~8 阶段数字）；补翻以太捕食者基础刻印、刻印效果快捷入口、领地管家提示与离线状态提醒；补翻冬季庆典活动商店及箱子道具",
+    "version": "v0.1.4",
+    "tag": "v0.1.4",
+    "publishedAt": "2026-12-26T01:28:23+08:00",
+    "buildTime": "2026-12-26 01:26:19",
+    "autoSummary": "译文更新（修订 1 条）",
+    "note": "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）",
     "notes": [
-      "优化成长任务阶段徽章显示（恢复 1~8 阶段数字）",
-      "补翻以太捕食者基础刻印、刻印效果快捷入口、领地管家提示与离线状态提醒",
-      "补翻冬季庆典活动商店及箱子道具"
+      "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）"
     ],
     "stats": {
       "totalRows": 700647,
@@ -28,9 +26,9 @@
         "sizeBytes": 140080376,
         "sizeLabel": "133.59 MB",
         "entryCount": 7,
-        "sha256": "f005747ca474475c7d540f61e3af83e8fffe587879c58becc75d4104c449c609",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.3/font-lite.lpk",
-        "releaseTag": "v0.1.3"
+        "sha256": "5e4225486858ab1fe116e78cff825585e689c31e0d78ea3a801cbe50b6e5e815",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.4/font-lite.lpk",
+        "releaseTag": "v0.1.4"
       },
       "full": {
         "available": true,
@@ -38,13 +36,37 @@
         "sizeBytes": 171205864,
         "sizeLabel": "163.27 MB",
         "entryCount": 31,
-        "sha256": "8941f66bff52a450251287e006a6316443e2489e3443079d1aa11e2e3965e155",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.3/font-full.lpk",
-        "releaseTag": "v0.1.3"
+        "sha256": "d631ce486f00a795d1aad808ecd995afd37a748920f96bf646bad668a8f3ce17",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.4/font-full.lpk",
+        "releaseTag": "v0.1.4"
       }
     }
   },
   "history": [
+    {
+      "version": "v0.1.4",
+      "tag": "v0.1.4",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T01:28:23+08:00",
+      "buildTime": "2026-12-26 01:26:19",
+      "autoSummary": "译文更新（修订 1 条）",
+      "note": "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）",
+      "notes": [
+        "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）"
+      ],
+      "variants": {
+        "lite": {
+          "available": true,
+          "sizeLabel": "133.59 MB",
+          "sha256": "5e4225486858ab1fe116e78cff825585e689c31e0d78ea3a801cbe50b6e5e815"
+        },
+        "full": {
+          "available": true,
+          "sizeLabel": "163.27 MB",
+          "sha256": "d631ce486f00a795d1aad808ecd995afd37a748920f96bf646bad668a8f3ce17"
+        }
+      }
+    },
     {
       "version": "v0.1.3",
       "tag": "v0.1.3",
