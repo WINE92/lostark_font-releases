@@ -1,16 +1,18 @@
 {
   "schemaVersion": 1,
   "repo": "WINE92/lostark_font-releases",
-  "updatedAt": "2026-12-26T01:28:23+08:00",
+  "updatedAt": "2026-12-31T19:24:39+08:00",
   "latest": {
-    "version": "v0.1.4",
-    "tag": "v0.1.4",
-    "publishedAt": "2026-12-26T01:28:23+08:00",
-    "buildTime": "2026-12-26 01:26:19",
-    "autoSummary": "译文更新（修订 1 条）",
-    "note": "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）",
+    "version": "v0.1.5",
+    "tag": "v0.1.5",
+    "publishedAt": "2026-12-31T19:24:39+08:00",
+    "buildTime": "2026-12-31 19:22:30",
+    "autoSummary": "译文更新（修订 15 条）",
+    "note": "优化字体垂直排版度量，修复商城与收集品栏数字底部轻微遮挡问题;补翻匠人气息悬停提示与分解确认弹窗;补翻自动分解及成长/活动强化支援提示共 12 条",
     "notes": [
-      "修复等待入场信息中副本匹配不显示当前人数的问题（恢复显示「当前/总人数 匹配中...」）"
+      "优化字体垂直排版度量，修复商城与收集品栏数字底部轻微遮挡问题",
+      "补翻匠人气息悬停提示与分解确认弹窗",
+      "补翻自动分解及成长/活动强化支援提示共 12 条"
     ],
     "stats": {
       "totalRows": 700647,
@@ -23,26 +25,52 @@
       "lite": {
         "available": true,
         "releaseAsset": "font-lite.lpk",
-        "sizeBytes": 140080376,
+        "sizeBytes": 140079328,
         "sizeLabel": "133.59 MB",
         "entryCount": 7,
-        "sha256": "5e4225486858ab1fe116e78cff825585e689c31e0d78ea3a801cbe50b6e5e815",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.4/font-lite.lpk",
-        "releaseTag": "v0.1.4"
+        "sha256": "19c4ba5e74cd7421d8c11cefe242b35ddd0f46878ea859d9bbe77a7aca2ca11a",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.5/font-lite.lpk",
+        "releaseTag": "v0.1.5"
       },
       "full": {
         "available": true,
         "releaseAsset": "font-full.lpk",
-        "sizeBytes": 171205864,
+        "sizeBytes": 171204816,
         "sizeLabel": "163.27 MB",
         "entryCount": 31,
-        "sha256": "d631ce486f00a795d1aad808ecd995afd37a748920f96bf646bad668a8f3ce17",
-        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.4/font-full.lpk",
-        "releaseTag": "v0.1.4"
+        "sha256": "afcf7bb09cf931512b9edaf9d11fbc1285d0eba179ab435b9ae905567abb4682",
+        "downloadUrl": "https://github.com/WINE92/lostark_font-releases/releases/download/v0.1.5/font-full.lpk",
+        "releaseTag": "v0.1.5"
       }
     }
   },
   "history": [
+    {
+      "version": "v0.1.5",
+      "tag": "v0.1.5",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T19:24:39+08:00",
+      "buildTime": "2026-12-31 19:22:30",
+      "autoSummary": "译文更新（修订 15 条）",
+      "note": "优化字体垂直排版度量，修复商城与收集品栏数字底部轻微遮挡问题;补翻匠人气息悬停提示与分解确认弹窗;补翻自动分解及成长/活动强化支援提示共 12 条",
+      "notes": [
+        "优化字体垂直排版度量，修复商城与收集品栏数字底部轻微遮挡问题",
+        "补翻匠人气息悬停提示与分解确认弹窗",
+        "补翻自动分解及成长/活动强化支援提示共 12 条"
+      ],
+      "variants": {
+        "lite": {
+          "available": true,
+          "sizeLabel": "133.59 MB",
+          "sha256": "19c4ba5e74cd7421d8c11cefe242b35ddd0f46878ea859d9bbe77a7aca2ca11a"
+        },
+        "full": {
+          "available": true,
+          "sizeLabel": "163.27 MB",
+          "sha256": "afcf7bb09cf931512b9edaf9d11fbc1285d0eba179ab435b9ae905567abb4682"
+        }
+      }
+    },
     {
       "version": "v0.1.4",
       "tag": "v0.1.4",
